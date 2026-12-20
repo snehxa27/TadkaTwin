@@ -1,0 +1,28 @@
+{
+  "name": "andaaz-se-api",
+  "version": "1.0.0",
+  "description": "Andaaz Se backend API for intuitive Indian cooking, sessions, media, Dadi Dictionary, gesture intelligence, Cooking DNA, Personal Cooking Twin, and Recipe Rescue.",
+  "type": "module",
+  "main": "index.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "dev": "node --env-file-if-exists=.env --watch src/server.mjs",
+    "dev:all": "node scripts/dev-fullstack.mjs",
+    "worker:video": "node --env-file-if-exists=.env scripts/video-worker.mjs",
+    "frontend:start": "node --env-file-if-exists=frontend/.env frontend/server.mjs",
+    "test": "node --test test/*.test.mjs frontend/test/*.test.mjs",
+    "test:backend": "node --test test/*.test.mjs",
+    "test:frontend": "node --test frontend/test/*.test.mjs",
+    "test:fullstack": "node --test frontend/test/fullstack-journeys.test.mjs",
+    "test:unit": "node --test test/unit.test.mjs",
+    "test:api": "node --test test/api.test.mjs",
+    "test:e2e": "node --test test/e2e.test.mjs",
+    "test:intelligence": "node --test test/intelligence.test.mjs",
+    "test:security": "node --test test/security.test.mjs",
+    "package:lambda": "node scripts/aws/package-lambda.mjs",
+    "test:aws-smoke": "node scripts/aws/aws-smoke-test.mjs"
+  }
+}

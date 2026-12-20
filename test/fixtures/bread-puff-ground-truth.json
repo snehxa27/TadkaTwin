@@ -1,0 +1,265 @@
+{
+  "datasetId": "bread-puff-118s-v1",
+  "videoFile": "vidssave.com Bread puff #ytshorts #youtubeshorts #tiffinrecpies#cooking 360P.mp4",
+  "mediaId": "med_096b1504de5245",
+  "durationSec": 118.36,
+  "resolution": { "width": 360, "height": 640 },
+  "notes": "Human-verified frame-by-frame visual ground truth from direct inspection of extracted 360x640 frames. Visually ambiguous foods are listed under ambiguousIngredients so honest uncertain/partial tags are scored fairly.",
+  "frames": [
+    {
+      "timestampSec": 0,
+      "timestampFormatted": "00:00.0",
+      "scene": "opening_serving_hook",
+      "stage": "serving",
+      "ingredients": ["bread puff"],
+      "ambiguousIngredients": [],
+      "utensils": ["serving platter"],
+      "utensilAliases": { "serving platter": ["platter", "tray", "plate", "serving tray", "black platter", "black tray"] },
+      "textEvidence": ["bread puff"],
+      "actions": []
+    },
+    {
+      "timestampSec": 5,
+      "timestampFormatted": "00:05.0",
+      "scene": "opening_serving_zoom_out",
+      "stage": "serving",
+      "ingredients": ["bread puff"],
+      "ambiguousIngredients": [],
+      "utensils": ["serving platter"],
+      "utensilAliases": { "serving platter": ["platter", "tray", "plate", "serving tray", "black platter", "black tray"] },
+      "textEvidence": ["bread puff"],
+      "actions": [],
+      "notes": "Camera zooms out while cook sets platter down; NO stove and NO stirring/cooking motion."
+    },
+    {
+      "timestampSec": 10,
+      "timestampFormatted": "00:10.0",
+      "scene": "heating_ghee",
+      "stage": "ingredient_addition",
+      "allowedStages": ["ingredient_addition", "cooking"],
+      "ingredients": [],
+      "ambiguousIngredients": ["ghee", "oil", "oil/ghee", "oil/fat", "butter"],
+      "utensils": ["kadhai", "metal spoon", "wooden spatula"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "pot", "cooking pot", "pan", "wok", "beige pot", "beige wok"],
+        "metal spoon": ["spoon", "metal spoon", "serving spoon", "spoon/spatula"],
+        "wooden spatula": ["wooden spatula", "spatula", "wooden spoon"]
+      },
+      "textEvidence": ["ghee"],
+      "actions": ["adding_ingredients"],
+      "optionalActions": ["pouring"]
+    },
+    {
+      "timestampSec": 15,
+      "timestampFormatted": "00:15.0",
+      "scene": "adding_and_stirring_pale_pieces",
+      "stage": "cooking",
+      "allowedStages": ["cooking", "ingredient_addition"],
+      "ingredients": [],
+      "ambiguousIngredients": ["potatoes", "potato", "paneer", "garlic", "onion", "pale chopped pieces", "oil", "ghee", "oil/ghee", "oil/fat"],
+      "utensils": ["kadhai", "wooden spatula", "plate"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "pot", "cooking pot", "pan", "wok"],
+        "wooden spatula": ["wooden spatula", "spatula", "wooden spoon", "spoon/spatula"],
+        "plate": ["plate", "serving plate", "black plate", "small plate"]
+      },
+      "textEvidence": [],
+      "actions": ["stirring"],
+      "optionalActions": ["adding_ingredients", "mixing"]
+    },
+    {
+      "timestampSec": 20,
+      "timestampFormatted": "00:20.0",
+      "scene": "adding_boiled_potatoes",
+      "stage": "ingredient_addition",
+      "allowedStages": ["ingredient_addition", "cooking"],
+      "ingredients": ["potato"],
+      "ingredientAliases": { "potato": ["potato", "potatoes", "boiled aloo", "boiled potato", "boiled potatoes", "aloo"] },
+      "ambiguousIngredients": ["pale chopped pieces", "oil", "ghee"],
+      "utensils": ["kadhai", "wooden spatula", "plate"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "pot", "cooking pot", "pan", "wok"],
+        "wooden spatula": ["wooden spatula", "spatula", "wooden spoon"],
+        "plate": ["plate", "black plate", "serving plate"]
+      },
+      "textEvidence": ["boiled aloo"],
+      "actions": ["adding_ingredients"],
+      "optionalActions": ["stirring", "mixing"]
+    },
+    {
+      "timestampSec": 25,
+      "timestampFormatted": "00:25.0",
+      "scene": "adding_corn_and_peppers",
+      "stage": "ingredient_addition",
+      "allowedStages": ["ingredient_addition", "cooking"],
+      "ingredients": ["corn", "bell pepper"],
+      "ingredientAliases": {
+        "corn": ["corn", "corns", "sweet corn"],
+        "bell pepper": ["bell pepper", "bell peppers", "capsicum", "red bell pepper", "yellow bell pepper", "green bell pepper", "chopped vegetables", "peppers"]
+      },
+      "ambiguousIngredients": ["tomato", "potatoes", "onion", "chopped vegetables"],
+      "utensils": ["kadhai", "wooden spatula", "plate"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "pot", "cooking pot", "pan", "wok"],
+        "wooden spatula": ["wooden spatula", "spatula", "wooden spoon"],
+        "plate": ["plate", "black plate", "serving plate"]
+      },
+      "textEvidence": ["corns"],
+      "actions": ["adding_ingredients"],
+      "optionalActions": ["mixing", "stirring"]
+    },
+    {
+      "timestampSec": 45,
+      "timestampFormatted": "00:45.0",
+      "scene": "adding_chilli_flakes",
+      "stage": "ingredient_addition",
+      "allowedStages": ["ingredient_addition", "cooking"],
+      "ingredients": ["chilli flakes"],
+      "ingredientAliases": { "chilli flakes": ["chilli flakes", "chili flakes", "red chili flakes", "red chilli flakes", "spices"] },
+      "ambiguousIngredients": ["mixed vegetables", "filling", "masala", "stir-fry", "sauteed vegetables"],
+      "utensils": ["kadhai", "wooden spatula", "spice jar"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "pot", "cooking pot", "pan", "wok"],
+        "wooden spatula": ["wooden spatula", "spatula", "wooden spoon"],
+        "spice jar": ["jar", "spice jar", "bottle", "container"]
+      },
+      "textEvidence": ["chilli flakes"],
+      "actions": ["adding_ingredients"],
+      "optionalActions": ["stirring"]
+    },
+    {
+      "timestampSec": 55,
+      "timestampFormatted": "00:55.0",
+      "scene": "sprinkling_cheese_or_paneer_on_filling",
+      "stage": "cooking",
+      "allowedStages": ["cooking", "ingredient_addition", "mixing"],
+      "ingredients": [],
+      "ambiguousIngredients": ["cheese", "grated cheese", "paneer", "grated cheese/paneer", "crumbled cheese", "mixed vegetables", "filling", "oil", "ghee", "oil/ghee"],
+      "utensils": ["kadhai", "wooden spatula"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "pot", "cooking pot", "pan", "wok"],
+        "wooden spatula": ["wooden spatula", "spatula", "wooden spoon"]
+      },
+      "textEvidence": [],
+      "actions": ["adding_ingredients"],
+      "optionalActions": ["stirring", "mixing"]
+    },
+    {
+      "timestampSec": 60,
+      "timestampFormatted": "01:00.0",
+      "scene": "rolling_bread_slice",
+      "stage": "preparation",
+      "ingredients": ["bread"],
+      "ingredientAliases": { "bread": ["bread", "bread slice", "white bread", "bread slices"] },
+      "ambiguousIngredients": [],
+      "utensils": ["rolling pin", "rolling board", "bowl"],
+      "utensilAliases": {
+        "rolling pin": ["rolling pin", "belan", "wooden rolling pin"],
+        "rolling board": ["rolling board", "chakla", "board", "marble board", "cutting board", "plate"],
+        "bowl": ["bowl", "metal bowl", "steel bowl", "small bowl"]
+      },
+      "textEvidence": [],
+      "actions": ["rolling_dough"],
+      "optionalActions": ["kneading"]
+    },
+    {
+      "timestampSec": 65,
+      "timestampFormatted": "01:05.0",
+      "scene": "cutting_bread_round",
+      "stage": "preparation",
+      "ingredients": ["bread"],
+      "ingredientAliases": { "bread": ["bread", "bread slice", "white bread"] },
+      "ambiguousIngredients": [],
+      "utensils": ["bowl", "rolling board", "rolling pin"],
+      "utensilAliases": {
+        "bowl": ["bowl", "metal bowl", "steel bowl", "cutter", "small bowl"],
+        "rolling board": ["rolling board", "chakla", "board", "marble board"],
+        "rolling pin": ["rolling pin", "belan", "wooden rolling pin"]
+      },
+      "textEvidence": [],
+      "actions": ["chopping"],
+      "optionalActions": ["rolling_dough"]
+    },
+    {
+      "timestampSec": 70,
+      "timestampFormatted": "01:10.0",
+      "scene": "bread_rounds_and_batter_bowl",
+      "stage": "preparation",
+      "ingredients": ["bread"],
+      "ingredientAliases": { "bread": ["bread", "bread rounds", "bread slices", "dough", "bread circles"] },
+      "ambiguousIngredients": ["batter", "slurry", "white liquid", "flour paste", "milk"],
+      "utensils": ["mixing bowl", "rolling board"],
+      "utensilAliases": {
+        "mixing bowl": ["bowl", "mixing bowl", "ceramic bowl"],
+        "rolling board": ["rolling board", "chakla", "board", "marble board", "plate"]
+      },
+      "textEvidence": [],
+      "actions": [],
+      "optionalActions": ["mixing"]
+    },
+    {
+      "timestampSec": 85,
+      "timestampFormatted": "01:25.0",
+      "scene": "deep_frying_with_skimmer",
+      "stage": "cooking",
+      "ingredients": ["frying oil", "bread puff"],
+      "ingredientAliases": {
+        "frying oil": ["oil", "frying oil", "cooking oil", "hot oil", "oil/ghee"],
+        "bread puff": ["bread puff", "fried bread puff", "bread puffs", "fried snack", "puff"]
+      },
+      "ambiguousIngredients": [],
+      "utensils": ["kadhai", "skimmer"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "metal kadhai", "pot", "wok", "frying pan", "pan", "cooking pot"],
+        "skimmer": ["skimmer", "slotted skimmer", "jhaara", "strainer", "spider strainer", "wire skimmer", "slotted spoon", "metal ladle"]
+      },
+      "textEvidence": [],
+      "actions": ["frying"],
+      "optionalActions": []
+    },
+    {
+      "timestampSec": 90,
+      "timestampFormatted": "01:30.0",
+      "scene": "deep_frying_bread_puff",
+      "stage": "cooking",
+      "ingredients": ["bread puff", "frying oil"],
+      "ingredientAliases": {
+        "bread puff": ["bread puff", "fried bread puff", "bread puffs", "fried snack", "fried dough", "puff"],
+        "frying oil": ["oil", "frying oil", "cooking oil", "hot oil", "oil/ghee", "oil/fat"]
+      },
+      "ambiguousIngredients": [],
+      "utensils": ["kadhai", "skimmer"],
+      "utensilAliases": {
+        "kadhai": ["kadhai", "kadai", "metal kadhai", "pot", "wok", "frying pan", "pan", "cooking pot"],
+        "skimmer": ["skimmer", "slotted skimmer", "jhaara", "strainer", "slotted spoon", "metal ladle", "metal ladle/spoon", "ladle", "frying spider", "spider strainer"]
+      },
+      "textEvidence": [],
+      "actions": ["frying"],
+      "optionalActions": []
+    },
+    {
+      "timestampSec": 110,
+      "timestampFormatted": "01:50.0",
+      "scene": "closing_serving_platter",
+      "stage": "serving",
+      "ingredients": ["bread puff"],
+      "ambiguousIngredients": [],
+      "utensils": ["serving platter"],
+      "utensilAliases": { "serving platter": ["platter", "tray", "plate", "serving tray", "black platter", "black tray"] },
+      "textEvidence": ["bread puff"],
+      "actions": []
+    },
+    {
+      "timestampSec": 115,
+      "timestampFormatted": "01:55.0",
+      "scene": "closing_serving_counter",
+      "stage": "serving",
+      "ingredients": ["bread puff"],
+      "ambiguousIngredients": [],
+      "utensils": ["serving platter"],
+      "utensilAliases": { "serving platter": ["platter", "tray", "plate", "serving tray", "black platter", "black tray"] },
+      "textEvidence": [],
+      "actions": []
+    }
+  ]
+}

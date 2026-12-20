@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.local-data/
+.local-storage/
+.DS_Store
+*.log
+*.pem
+*.key
+*.sqlite
+*.sqlite-*
+*.zip
+coverage/
+dist/
